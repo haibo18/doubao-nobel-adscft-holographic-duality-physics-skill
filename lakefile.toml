@@ -1,0 +1,5 @@
+name = "doubao-nobel-adscft-holographic-duality-physics-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
